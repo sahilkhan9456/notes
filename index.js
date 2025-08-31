@@ -45,9 +45,10 @@ app.delete("/notes/:indexid",(req,res)=>{
         res.json({
             message: "updated successfully"
         })
+    
   })
 
-  
+
 app.listen(3000, () => {
     console.log("server started successfully")
 })
